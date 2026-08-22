@@ -2,6 +2,8 @@
 
 An interactive Power BI dashboard built on a mobile phone sales dataset (2021–2024), covering brand-wise performance, revenue trends, customer demographics, ratings, and payment behavior.
 
+![Sales](https://img.shields.io/badge/Power%20BI-Dashboard-yellow) ![Data](https://img.shields.io/badge/Rows-3835-blue) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
+
 ---
 
 ## 📊 Overview
